@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thanveen Afnan | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fdfcfe; 
+            background-image: radial-gradient(at 0% 0%, rgba(168, 85, 247, 0.05) 0px, transparent 50%),
+                              radial-gradient(at 100% 100%, rgba(236, 72, 153, 0.05) 0px, transparent 50%);
+            color: #1e293b;
+        }
+        .hero-bg {
+            background: #0f172a; 
+            color: white;
+        }
+        .purple-gradient-text {
+            background: linear-gradient(90deg, #a855f7, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(168, 85, 247, 0.2);
+        }
+        .nav-link:hover {
+            color: #a855f7;
+            transition: 0.3s;
+        }
+        .project-card {
+            background: linear-gradient(135deg, rgba(168, 85, 247, 0.1), rgba(236, 72, 153, 0.1));
+            border: 1px solid rgba(168, 85, 247, 0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full z-50 glass-card">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-xl font-bold tracking-tighter uppercase">TA<span class="text-purple-500">.</span></div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-widest">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <button class="md:hidden" id="menu-btn"><i data-lucide="menu"></i></button>
+        </div>
+    </nav>
+
+    <section id="home" class="min-h-screen flex items-center justify-center pt-28 px-6 hero-bg rounded-b-[4rem] shadow-2xl">
+        <div class="text-center reveal">
+            <div class="relative w-44 h-44 md:w-52 md:h-52 mx-auto mb-8">
+                <div class="absolute inset-0 bg-gradient-to-tr from-purple-500 to-pink-500 rounded-full blur-xl opacity-40 animate-pulse"></div>
+                <img 
+                    src="profile.jpg" 
+                    alt="Thanveen Afnan" 
+                    onerror="this.src='https://ui-avatars.com/api/?name=Thanveen+Afnan&background=a855f7&color=fff&size=256'"
+                    class="relative w-full h-full object-cover rounded-full border-4 border-slate-800 shadow-2xl"
+                >
+            </div>
+
+            <h2 class="text-purple-400 font-semibold tracking-widest mb-3 uppercase text-sm">Artificial Intelligence Student</h2>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">
+                Hi, I'm <span class="purple-gradient-text">Thanveen Afnan</span> 👋
+            </h1>
+            <p class="text-slate-300 text-lg md:text-xl max-w-2xl mx-auto mb-8">
+                AI & Data Science Student | Exploring Generative AI & Intelligent Systems
+            </p>
+
+            <div class="flex justify-center space-x-6 mb-10 text-slate-400">
+                <a href="#" class="hover:text-purple-400 transition"><i data-lucide="github"></i></a>
+                <a href="#" class="hover:text-purple-400 transition"><i data-lucide="linkedin"></i></a>
+                <a href="#" class="hover:text-purple-400 transition"><i data-lucide="mail"></i></a>
+            </div>
+
+            <div class="flex justify-center space-x-4">
+                <a href="#projects" class="bg-purple-600 hover:bg-purple-700 text-white px-8 py-3 rounded-full font-medium transition duration-300 shadow-lg shadow-purple-500/20">View My Work</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 px-6">
+        <div class="max-w-4xl mx-auto reveal text-center">
+            <h2 class="text-3xl font-bold mb-8 purple-gradient-text uppercase tracking-widest">About Me</h2>
+            <p class="text-slate-600 leading-relaxed text-lg italic">
+                "I am a 3rd year Artificial Intelligence & Data Science student passionate about Generative AI, Machine Learning, and building intelligent systems that create real-world impact."
+            </p>
+        </div>
+    </section>
+
+    <section id="education" class="py-24 px-6 bg-white/50">
+        <div class="max-w-4xl mx-auto reveal">
+            <h2 class="text-3xl font-bold mb-12 text-center uppercase tracking-widest">Education</h2>
+            <div class="glass-card p-10 rounded-3xl text-center">
+                <h3 class="text-2xl font-bold text-purple-700">B.Tech in Artificial Intelligence & Data Science</h3>
+                <p class="text-3xl font-black my-4 purple-gradient-text">CGPA: 8.93</p>
+                <p class="text-slate-500 tracking-widest uppercase text-sm">3rd Year Student</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-24 px-6">
+        <div class="max-w-5xl mx-auto reveal">
+            <h2 class="text-3xl font-bold mb-12 text-center uppercase tracking-widest">Projects</h2>
+            <div class="max-w-2xl mx-auto">
+                <div class="project-card p-10 rounded-[2.5rem] text-center shadow-xl shadow-purple-500/5 group hover:scale-[1.02] transition duration-500">
+                    <div class="bg-purple-500/10 w-20 h-20 rounded-3xl flex items-center justify-center mx-auto mb-6">
+                        <i data-lucide="globe" class="text-purple-600 w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Personal Portfolio Website</h3>
+                    <p class="text-slate-500 mb-6">Designed and deployed using HTML & GitHub Pages.</p>
+                    <div class="flex justify-center gap-3">
+                        <span class="px-4 py-1.5 bg-purple-600 text-white rounded-full text-xs font-bold shadow-lg shadow-purple-500/20">HTML</span>
+                        <span class="px-4 py-1.5 bg-pink-500 text-white rounded-full text-xs font-bold shadow-lg shadow-pink-500/20">GitHub Pages</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-24 px-6 bg-white/50">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center uppercase tracking-widest">Technical Skills</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="glass-card p-8 rounded-2xl text-center reveal transition hover:scale-105">
+                    <div class="bg-purple-100 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 text-purple-600 font-bold">Py</div>
+                    <p class="font-bold">Python</p>
+                </div>
+                <div class="glass-card p-8 rounded-2xl text-center reveal transition hover:scale-105">
+                    <div class="bg-purple-100 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 text-purple-600"><i data-lucide="brain"></i></div>
+                    <p class="font-bold">Generative AI</p>
+                </div>
+                <div class="glass-card p-8 rounded-2xl text-center reveal transition hover:scale-105">
+                    <div class="bg-purple-100 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 text-purple-600"><i data-lucide="code"></i></div>
+                    <p class="font-bold">HTML & CSS</p>
+                </div>
+                <div class="glass-card p-8 rounded-2xl text-center reveal transition hover:scale-105">
+                    <div class="bg-purple-100 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 text-purple-600"><i data-lucide="github"></i></div>
+                    <p class="font-bold">GitHub</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 px-6 hero-bg rounded-t-[4rem]">
+        <div class="max-w-4xl mx-auto text-center reveal">
+            <h2 class="text-3xl font-bold mb-12 uppercase tracking-widest">Get In Touch</h2>
+            <div class="glass-card p-12 rounded-[3rem] bg-white/5 border-none">
+                <p class="text-purple-400 font-bold mb-4 uppercase tracking-[0.3em] text-xs">Email Me</p>
+                <p class="text-2xl md:text-3xl font-bold">shaikthanveen@gmail.com</p>
+            </div>
+            <p class="mt-12 text-slate-500 italic text-sm">"Passionate about AI research, technology for social impact, and continuous learning."</p>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-slate-500 text-[10px] tracking-[0.5em] uppercase">
+        © 2026 Thanveen Afnan | AI & Data Science Student
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        ScrollReveal().reveal('.reveal', {
+            distance: '60px',
+            duration: 1000,
+            easing: 'cubic-bezier(0.5, 0, 0, 1)',
+            interval: 200
+        });
+    </script>
+</body>
+</html>
